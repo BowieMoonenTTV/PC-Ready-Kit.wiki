@@ -1,5 +1,7 @@
 # PC Ready Kit
 
+![PC Ready Kit icon: pixel-art gaming PC with a green check mark](icon-256.png)
+
 PC Ready Kit is a Windows tool for gaming PC setup and repair. The project tagline is "Set up. Tune up. Game on." The descriptive line is "Gaming PC setup and repair for Windows."
 
 The creator is BowieMoonen. The GitHub repository is [BowieMoonenTTV/PC-Ready-Kit](https://github.com/BowieMoonenTTV/PC-Ready-Kit). It was formerly named Gaming-Pc-Setup.
@@ -35,7 +37,7 @@ The preview can:
 - Run DISM with local repair sources, then System File Checker.
 - Read CPU and GPU temperatures from HWiNFO when that program exposes them.
 
-Full PC setup also installs a fixed bundle. That bundle includes Speccy and Malwarebytes. Speccy is not in the app picker in this preview. See [App picker](App-Picker).
+Full PC setup installs a fixed bundle that includes Malwarebytes and does not include Speccy. Speccy is an optional download. See [App picker](App-Picker).
 
 Setup writes a local report. It does not upload that report.
 
@@ -68,4 +70,4 @@ Pull request #1 changes the window title to **PC Ready Kit**. The window then sh
 
 The same three lines are written at the top of the report and printed in console mode. The built file in that branch is `pc-ready-kit.bat`. The v0.1.0 download stays `gaming-pc-setup-universal.bat`. That pull request does not republish v0.1.0. The publish job exits if the v0.1.0 release already exists.
 
-That pull request also adds opt-in Bitwarden, Tailscale, and NVDA, puts Speccy in the picker, adds a Grok Bot link, tries to create a restore point before changes, uses a 12 point font and a high contrast control, adds screen-reader names and Alt-key shortcuts, documents `/console`, fixes the release checksum file layout, and adds an MIT `LICENSE`. Each of those is described on the page it belongs to, under the same heading.
+That pull request also adds opt-in Bitwarden, Tailscale, and NVDA, puts Speccy in the picker, adds a Grok Bot link, tries to create a restore point before changes, uses a 16 point font, a text size control, and a high contrast control, adds screen-reader names and Alt-key shortcuts, documents `/console`, fixes the release checksum file layout, and adds an MIT `LICENSE`. Each of those is described on the page it belongs to, under the same heading.
